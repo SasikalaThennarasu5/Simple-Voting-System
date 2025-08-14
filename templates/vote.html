@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>Vote</title></head>
+<body>
+    <h1>Cast Your Vote</h1>
+    <form method="POST">
+        {{ form.hidden_tag() }}
+        {{ form.voter_name.label }} {{ form.voter_name() }}<br>
+        {{ form.candidate_id.label }} {{ form.candidate_id() }}<br>
+        {{ form.submit() }}
+    </form>
+    <a href="{{ url_for('index') }}">Back</a>
+</body>
+</html>

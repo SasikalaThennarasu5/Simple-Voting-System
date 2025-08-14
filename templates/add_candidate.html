@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>Add Candidate</title></head>
+<body>
+    <h1>Add Candidate</h1>
+    <form method="POST">
+        {{ form.hidden_tag() }}
+        {{ form.name.label }} {{ form.name() }}<br>
+        {{ form.party.label }} {{ form.party() }}<br>
+        {{ form.submit() }}
+    </form>
+    <a href="{{ url_for('index') }}">Back</a>
+</body>
+</html>

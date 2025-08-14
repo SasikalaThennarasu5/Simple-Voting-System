@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voting System</title>
+</head>
+<body>
+    <h1>Voting System</h1>
+    <a href="{{ url_for('add_candidate') }}">Add Candidate</a> |
+    <a href="{{ url_for('vote') }}">Vote</a> |
+    <a href="{{ url_for('results') }}">View Results</a>
+
+    <h2>Candidates</h2>
+    <ul>
+        {% for c in candidates %}
+            <li>{{ c.name }} ({{ c.party }})</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
